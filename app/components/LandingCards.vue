@@ -24,11 +24,6 @@ const advantages = computed<{
 </script>
 
 <template>
-<UPageHeader class="text-3xl">
-  <span class="flex justify-center font-bold" >
-    Наши преимущества
-  </span>
-</UPageHeader>
 <UMarquee class="py-4" :overlay="false" :pause-on-hover="true">
   <UCard v-for="card in advantages" :key="card.text" class="w-48 h-48" variant="landing">
     <template #default>
