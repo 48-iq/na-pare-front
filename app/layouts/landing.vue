@@ -7,6 +7,7 @@
 <UMain>
   <slot/>
 </UMain>
+<LandingFooter/>
 </template>
 
 <style scoped>

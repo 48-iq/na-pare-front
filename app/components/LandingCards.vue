@@ -25,7 +25,12 @@ const advantages = computed<{
 
 <template>
 <UMarquee class="py-4" :overlay="false" :pause-on-hover="true">
-  <UCard v-for="card in advantages" :key="card.text" class="w-48 h-48" variant="landing">
+  <UCard 
+    v-for="(card, index) in advantages" 
+    :key="index" 
+    class="w-48 h-48" 
+    variant="landing"
+  >
     <template #default>
       <div class="flex items-center justify-center">
         <Icon :name="card.name" class="w-16 h-16" alt="картинка"/>
